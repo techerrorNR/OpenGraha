@@ -9,7 +9,4 @@ venv/
 dist/
 build/
 .calculation.json
-data/history/
-data/latest.json
-data/manifest.json
 
