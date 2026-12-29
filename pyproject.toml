@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opengraha"
+version = "0.1.0"
+description = "Reproducible planetary ephemeris data generator"
+requires-python = ">=3.12"
+dependencies = ["skyfield==1.53", "numpy==2.2.3"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4", "jsonschema==4.23.0", "ruff==0.9.7"]
+
+[project.scripts]
+opengraha = "opengraha.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+

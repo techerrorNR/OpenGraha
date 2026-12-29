@@ -1,0 +1,32 @@
+name: Update planetary data
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: opengraha-data-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with:
+          path: .cache/opengraha
+          key: opengraha-kernel-${{ runner.os }}-${{ hashFiles('config.toml') }}
+      - run: python -m pip install -r requirements.lock && python -m pip install --no-deps -e .
+      - run: python -m opengraha sync --config config.toml
+      - run: python -m opengraha validate --data-dir data
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/
+          git diff --cached --quiet || (git commit -m "data: update ephemeris" && git push)
+

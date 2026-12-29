@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","required":["schema_version","model_version","timestamp_utc","records"],"properties":{"schema_version":{"type":"string"},"model_version":{"type":"string"},"timestamp_utc":{"type":"string","format":"date-time"},"records":{"type":"array","items":{"$ref":"record.schema.json"}}}}
