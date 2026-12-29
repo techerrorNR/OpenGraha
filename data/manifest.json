@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "model_version": "skyfield-de440s-geometric-node-v1",
+  "interval_minutes": 15,
+  "latest_complete_slot": "2026-01-08T00:00:00Z",
+  "record_count": 8076,
+  "files": [
+    {
+      "path": "history/2026/01.csv",
+      "sha256": "2146afd094b669eeb1c8cd818865b6feef0a967fa6a5ac9bb154d4063223be0e"
+    },
+    {
+      "path": "history/2026/01.jsonl",
+      "sha256": "dddb172e746cc3b9b0b99dbc3f0623e130b3de0f1a5e9550a394d085e59eaef4"
+    }
+  ]
+}
