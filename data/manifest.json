@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "model_version": "skyfield-de440s-geometric-node-v1",
   "interval_minutes": 15,
-  "latest_complete_slot": "2026-01-22T00:30:00Z",
-  "record_count": 24228,
+  "latest_complete_slot": "2026-01-29T00:45:00Z",
+  "record_count": 32304,
   "files": [
     {
       "path": "history/2026/01.csv.gz",
-      "sha256": "a5cfd14dd121df8697b2c44a3ee981cad4a3c1eb8ae1fdd4b942938b09631805"
+      "sha256": "c8b3995d3154493f0550ae2108ce8ef10c29d8568cb233310fb34f3225164539"
     },
     {
       "path": "history/2026/01.jsonl.gz",
-      "sha256": "467a06645e9d0bb44e2afa64c9c00d047fc1341af9125a8adb1320a070688db7"
+      "sha256": "ec0d9948905a35d7128912fe219ec3a2919393de3b3013000cbc79140ed583a5"
     }
   ]
 }
