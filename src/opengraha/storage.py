@@ -1,4 +1,5 @@
 import csv
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -12,8 +13,12 @@ def sort_records(records):
 
 def read_records(root: Path):
     records = []
-    for path in (root / "history").glob("**/*.jsonl") if (root / "history").exists() else ():
-        records.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line)
+    history = root / "history"
+    paths = list(history.glob("**/*.jsonl.gz")) + list(history.glob("**/*.jsonl")) if history.exists() else []
+    for path in paths:
+        opener = gzip.open if path.suffix == ".gz" else open
+        with opener(path, "rt", encoding="utf-8") as fh:
+            records.extend(json.loads(line) for line in fh if line.strip())
     validate_records(records)
     return records
 
@@ -27,10 +32,16 @@ def write_partitions(records, root: Path):
         folder = root / "history" / key[:4]
         folder.mkdir(parents=True, exist_ok=True)
         stem = folder / key[5:]
-        with (stem.with_suffix(".jsonl")).open("w", encoding="utf-8", newline="\n") as fh:
+        jsonl_path = stem.with_suffix(".jsonl.gz")
+        csv_path = stem.with_suffix(".csv.gz")
+        # Remove the legacy uncompressed partition when migrating it.
+        for legacy in (stem.with_suffix(".jsonl"), stem.with_suffix(".csv")):
+            if legacy.exists():
+                legacy.unlink()
+        with gzip.open(jsonl_path, "wt", encoding="utf-8", newline="\n", compresslevel=9) as fh:
             for record in group:
                 fh.write(json.dumps(record, sort_keys=False, separators=(",", ":"), allow_nan=False) + "\n")
-        with (stem.with_suffix(".csv")).open("w", encoding="utf-8", newline="") as fh:
+        with gzip.open(csv_path, "wt", encoding="utf-8", newline="", compresslevel=9) as fh:
             writer = csv.DictWriter(fh, fieldnames=FIELDS, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(group)
@@ -40,7 +51,7 @@ def write_partitions(records, root: Path):
         (root / "latest.json").write_text(json.dumps(latest, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     manifest_files = []
     for path in sorted((root / "history").glob("**/*")) if (root / "history").exists() else ():
-        if path.is_file() and path.suffix in {".jsonl", ".csv"}:
+        if path.is_file() and path.suffix == ".gz":
             manifest_files.append({"path": str(path.relative_to(root)).replace("\\", "/"), "sha256": _file_hash(path)})
     (root / "manifest.json").write_text(json.dumps({"schema_version": records[-1]["schema_version"] if records else "1.0", "model_version": records[-1]["model_version"] if records else None, "interval_minutes": 15, "latest_complete_slot": records[-1]["timestamp_utc"] if records else None, "record_count": len(records), "files": manifest_files}, indent=2) + "\n", encoding="utf-8")
 

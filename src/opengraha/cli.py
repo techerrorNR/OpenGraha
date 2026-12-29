@@ -26,9 +26,7 @@ def main(argv=None):
     val.add_argument("--data-dir", default="data")
     args = parser.parse_args(argv)
     if args.command == "validate":
-        records = []
-        for path in Path(args.data_dir).glob("history/**/*.jsonl"):
-            records.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines())
+        records = read_records(Path(args.data_dir))
         validate_records(records)
         print(f"valid: {len(records)} records")
         return 0

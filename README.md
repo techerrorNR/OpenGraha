@@ -11,7 +11,7 @@ The working MVP includes:
 - Real Skyfield/JPL calculations for the Sun, Moon, planets and Pluto
 - Geometric osculating ascending and descending lunar nodes (Rahu and Ketu)
 - Tropical longitude, ecliptic latitude, distance, right ascension, declination and motion
-- JSON Lines, CSV, snapshot and manifest output
+- Gzip-compressed JSON Lines and CSV history partitions, plus readable snapshots and manifests
 - Quarter-hour backfill and bounded missing-range synchronization
 - JSON Schemas, unit tests and GitHub Actions CI/update workflows
 
@@ -29,7 +29,7 @@ Sidereal/Lahiri fields are currently marked `unvalidated` and remain null. Indep
 python -m pip install -e ".[dev]"
 ```
 
-The kernel is cached under `.cache/opengraha/` and is not committed to the repository.
+The kernel is cached under `.cache/opengraha/` and is not committed to the repository. Historical partitions use gzip compression so monthly files remain small enough for a practical Git repository.
 
 ## CLI
 
@@ -67,7 +67,9 @@ pytest -q
 ruff check .
 ```
 
-`sync` reads existing JSONL records, finds the oldest missing quarter-hour slot, processes at most the configured batch size, and writes deterministic monthly JSONL/CSV partitions plus `latest.json` and `manifest.json`. It is designed to be safe to retry after a scheduler outage.
+`sync` reads existing JSONL or compressed JSONL records, finds the oldest missing quarter-hour slot, processes at most the configured batch size, and writes deterministic `.jsonl.gz`/`.csv.gz` monthly partitions plus `latest.json` and `manifest.json`. It is designed to be safe to retry after a scheduler outage.
+
+Historical files are gzip streams. Downloaders should decompress them before parsing; for example, Python can use `gzip.open(url_or_file, "rt")` after downloading the file. `latest.json` remains uncompressed for simple consumers.
 
 ## Data conventions
 
