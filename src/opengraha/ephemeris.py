@@ -31,7 +31,7 @@ def load_ephemeris(cache_dir: Path, name: str, url: str, expected_sha256: str) -
     if not path.exists():
         if not expected_sha256:
             raise RuntimeError("kernel_sha256 is required before downloading an ephemeris kernel")
-        load(url, filename=str(path), reload=False)
+        load.download(url, filename=str(path))
     actual = sha256(path)
     if expected_sha256 and actual.lower() != expected_sha256.lower():
         raise RuntimeError(f"kernel checksum mismatch: expected {expected_sha256}, got {actual}")
