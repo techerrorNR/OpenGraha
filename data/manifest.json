@@ -2,24 +2,24 @@
   "schema_version": "1.0",
   "model_version": "skyfield-de440s-geometric-node-v1",
   "interval_minutes": 15,
-  "latest_complete_slot": "2026-02-19T01:30:00Z",
-  "record_count": 56532,
+  "latest_complete_slot": "2026-02-26T01:45:00Z",
+  "record_count": 64608,
   "files": [
     {
       "path": "history/2026/01.csv.gz",
-      "sha256": "45ee53e3ee7f9fc30bc02583f8f29b1d8bcf62a9553060a5a1f9563fb9b03860"
+      "sha256": "bd746cb6d63e14d9571e2d75da359c1ea8a41b39b956bf62ecf75ce90e4f3fce"
     },
     {
       "path": "history/2026/01.jsonl.gz",
-      "sha256": "0526deaa1a2c3430301d41141450b547182d00bb0cd59e69c594dcf7cdd515b6"
+      "sha256": "28ec72c7756f63d91bd7970ae8aac40469e1ba3697574ad6b0631a335139b398"
     },
     {
       "path": "history/2026/02.csv.gz",
-      "sha256": "ba25a29b45ed57c91e0ec6023bc8826e81f2e01cf94130a22effb15b6a0d38f6"
+      "sha256": "782aab6b5039374842610dbf6a49bb18238690b6a30ee4831845889de4c8a554"
     },
     {
       "path": "history/2026/02.jsonl.gz",
-      "sha256": "0e0d976f91e1f1352c69fccec03d68b5887d5680477610fb911b6ae81c1ffc95"
+      "sha256": "1e7dac082b682d03c07998750fb52e6fabf551a9b89125e2a24b4c855822cecf"
     }
   ]
 }
