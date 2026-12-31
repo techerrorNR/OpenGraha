@@ -2,32 +2,32 @@
   "schema_version": "1.0",
   "model_version": "skyfield-de440s-geometric-node-v1",
   "interval_minutes": 15,
-  "latest_complete_slot": "2026-03-12T02:15:00Z",
-  "record_count": 80760,
+  "latest_complete_slot": "2026-03-19T02:30:00Z",
+  "record_count": 88836,
   "files": [
     {
       "path": "history/2026/01.csv.gz",
-      "sha256": "81f4cff400fe9b5060c8e8d4153e63ac87677f39b263efcf9b6ebc8df1d5b099"
+      "sha256": "830676c1a5390d768ca4032466ecf8557e678d0a9c3b476faf8ac09fd02c16ef"
     },
     {
       "path": "history/2026/01.jsonl.gz",
-      "sha256": "b2e141df707a12257a7428a3997ae7d32362ea878c70e18f9bf530210027e1e7"
+      "sha256": "dc0fb83c9c112c4022b89748e2ab4f6b4de42a7f6db15743e19713ffe98db993"
     },
     {
       "path": "history/2026/02.csv.gz",
-      "sha256": "8f7ccd0393b8bdefb5a599375920520b352e246d4cf444715a812aab7fe515b0"
+      "sha256": "e4aa11b100645c7919383b87d8fd46db39f8c653d6ae5e6a622bcb12747e3b84"
     },
     {
       "path": "history/2026/02.jsonl.gz",
-      "sha256": "a513e138ddb7041169c731a971fe999c15c774cf516156975f35081a4f7ff714"
+      "sha256": "ae18d216480df8df7b6f5b9efe7f60ec42e0a70cda111d6e4a0fa8a7c3e9ce1c"
     },
     {
       "path": "history/2026/03.csv.gz",
-      "sha256": "bb50f817192de5e1009e5e44465c22c3e201447fa64aeef4bf716c8d1be92a3a"
+      "sha256": "8c61ee33493b76f6d143365b89c620b5ce697825c418033c122d93dea46ad49c"
     },
     {
       "path": "history/2026/03.jsonl.gz",
-      "sha256": "d127f49751250757692f3faf590afd624a6af5fe7e0bb2ea4424f380eafb8916"
+      "sha256": "4d96972f1f612a763ca47ef0baa2f0cb906fb5ebf2b45f82eda0a6cb0ff247c3"
     }
   ]
 }
