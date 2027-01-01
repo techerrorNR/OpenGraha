@@ -2,40 +2,40 @@
   "schema_version": "1.0",
   "model_version": "skyfield-de440s-geometric-node-v1",
   "interval_minutes": 15,
-  "latest_complete_slot": "2026-04-02T03:00:00Z",
-  "record_count": 104988,
+  "latest_complete_slot": "2026-04-09T03:15:00Z",
+  "record_count": 113064,
   "files": [
     {
       "path": "history/2026/01.csv.gz",
-      "sha256": "49b6ea125d3d947ee32fac87bd53bde28285b3e3fd5f89b7102776ff3d8ec057"
+      "sha256": "0bb673b591a3600ddaea42cb8ffc8acce7892ba0a22e5ba1a0c3b728d39e83b1"
     },
     {
       "path": "history/2026/01.jsonl.gz",
-      "sha256": "211c135f9844e4d25b7893be914853317b81b9319e5e7e996a07876afe6bc868"
+      "sha256": "dbff59c24166c2e714e485d893219ed3595a99c64be7abcb1f7692ececa82b14"
     },
     {
       "path": "history/2026/02.csv.gz",
-      "sha256": "05e560554b322d7e03993bf41b9314bd16a0c3c0de11bbfb87bb26a404a19043"
+      "sha256": "4c38b913eefbbb116dc136bceca64f116835f442c1b4ce4ed30ff82080dbc9fb"
     },
     {
       "path": "history/2026/02.jsonl.gz",
-      "sha256": "9cf5b2678d3755f32dac7d52644248f43bedca698c1d14ab36c903f7dfedfbec"
+      "sha256": "d61c4e320e96a7a68ddee657f85f0463b9131030ab76ba9caf7fbf97cc18e158"
     },
     {
       "path": "history/2026/03.csv.gz",
-      "sha256": "43621dc32dbe4e2c21ff7b5924016845932be016f854f10db7295b97e9dcb91e"
+      "sha256": "fcd445a334f99da06a3c9f3c12eea63cfbea2aac51adff2fa175194beee052d4"
     },
     {
       "path": "history/2026/03.jsonl.gz",
-      "sha256": "cc6933273c34c4569e8936e6b0f648bf508e883e480ff869f78cc05f82dae0eb"
+      "sha256": "c4ca959be3a33b9e9a3b469b8b168e3fb232af4df73a8a50b5b9b272fd4156a1"
     },
     {
       "path": "history/2026/04.csv.gz",
-      "sha256": "b29b0bd255659268734cffc1a08ef9fa5b865c557882a88c167a9f41c6440645"
+      "sha256": "1e2df34bf988988b57e875bfb4085c0c0dc5bb5d323741313a105619ffd65bc7"
     },
     {
       "path": "history/2026/04.jsonl.gz",
-      "sha256": "cf0a95a5ae807e0e685c04422642417c08d09ceeabc8be5c723c2b3b3a9b7a17"
+      "sha256": "8a60080a08340d1d0a502d4966b379fb2c9538a78a874950ef9ccf09c84cbed8"
     }
   ]
 }
