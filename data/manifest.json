@@ -2,40 +2,40 @@
   "schema_version": "1.0",
   "model_version": "skyfield-de440s-geometric-node-v1",
   "interval_minutes": 15,
-  "latest_complete_slot": "2026-04-09T03:15:00Z",
-  "record_count": 113064,
+  "latest_complete_slot": "2026-04-16T03:30:00Z",
+  "record_count": 121140,
   "files": [
     {
       "path": "history/2026/01.csv.gz",
-      "sha256": "0bb673b591a3600ddaea42cb8ffc8acce7892ba0a22e5ba1a0c3b728d39e83b1"
+      "sha256": "ad7c1c7b7e7e3a1fd0223055db1df663c02e32c314cb2bf87cefad0e1702bed0"
     },
     {
       "path": "history/2026/01.jsonl.gz",
-      "sha256": "dbff59c24166c2e714e485d893219ed3595a99c64be7abcb1f7692ececa82b14"
+      "sha256": "007fd99561bcacf669b98a3790282d7c2faad5ab4577f44fbabf3cc12c04df40"
     },
     {
       "path": "history/2026/02.csv.gz",
-      "sha256": "4c38b913eefbbb116dc136bceca64f116835f442c1b4ce4ed30ff82080dbc9fb"
+      "sha256": "81833ca639ab1c463ba961ccab412f34f52277a93b09733921d44bf1d92cc875"
     },
     {
       "path": "history/2026/02.jsonl.gz",
-      "sha256": "d61c4e320e96a7a68ddee657f85f0463b9131030ab76ba9caf7fbf97cc18e158"
+      "sha256": "d2752828ed6b6c929f0b437bae8851768cba47e5b4c5644de377db879c2b832e"
     },
     {
       "path": "history/2026/03.csv.gz",
-      "sha256": "fcd445a334f99da06a3c9f3c12eea63cfbea2aac51adff2fa175194beee052d4"
+      "sha256": "c88a523fa32301ab0a5712ae65e9608d2bba9aff8d773d1918648c87c5fe56c9"
     },
     {
       "path": "history/2026/03.jsonl.gz",
-      "sha256": "c4ca959be3a33b9e9a3b469b8b168e3fb232af4df73a8a50b5b9b272fd4156a1"
+      "sha256": "e4d69238fa687a95245d5d38b82a57b1fb088c8ae872448451b82b0df964fff4"
     },
     {
       "path": "history/2026/04.csv.gz",
-      "sha256": "1e2df34bf988988b57e875bfb4085c0c0dc5bb5d323741313a105619ffd65bc7"
+      "sha256": "5962a13d9d6637a1a5abeb834e76f5074d73bd914cb6b465963be76b614558c6"
     },
     {
       "path": "history/2026/04.jsonl.gz",
-      "sha256": "8a60080a08340d1d0a502d4966b379fb2c9538a78a874950ef9ccf09c84cbed8"
+      "sha256": "02b7cc95739463e7f96586de46b9351bdab871c6aee16d12e3b5d07b4ec3673f"
     }
   ]
 }
